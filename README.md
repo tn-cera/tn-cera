@@ -83,6 +83,8 @@ A local dataset manager.
 
 ### 🛠️ Tech stack
 
+<img src="./assets/ticker.svg" width="100%" alt="Scrolling list of tools">
+
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | `Python` · `SQL` |
