@@ -1,136 +1,46 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Tanmay Navhade | Data Engineering, Big Data Analytics, Cloud Computing">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&lines=Building+batch+and+streaming+pipelines;Turning+raw+data+into+useful+insights;Open+to+entry-level+data+and+cloud+roles" alt="Building batch and streaming pipelines">
 
-# 🌟 TANMAY NAVHADE 🌟
-### ✨ Aspiring Data Engineer | Big Data Analytics ✨
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=800&lines=Big+Data+Analytics+%40+C-DAC;Building+Data+Engineering+Projects;Exploring+Distributed+Data+Systems)](https://git.io/typing-svg)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&animation=twinkling&fontColor=fff" width="100%"/>
-
+  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </div>
 
----
+## 👋 About me
 
-## 🎯 **ABOUT ME**
+I build **data engineering, distributed processing and analytics** projects, with a focus on well-structured, reproducible workflows that connect raw data to useful insights.
 
-```typescript
-const developer = {
-    location: "India 🇮🇳",
-    title: "Aspiring Data Engineer",
-    role: "PGCP-BDA Student @ C-DAC",
-    education: {
-        current: "PGCP in Big Data Analytics",
-        completed: "B.Tech CSE | Diploma in Computer Science"
-    },
-    passions: [
-        "Building batch and streaming data pipelines",
-        "Exploring distributed data processing",
-        "Working with cloud data platforms and analytics"
-    ],
-    funFact: "I enjoy understanding how data systems work under the hood!"
-};
-```
+## 🏆 Highlights
 
----
+<img src="assets/highlights.svg" width="100%" alt="307K+ loan applicants, 1.67M previous loan records, 100K flight records, 3 Kafka brokers">
 
-## 🐍 **CONTRIBUTION SNAKE**
+## 🚀 Projects
+
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| **FraudShield** | Real-time fraud detection on synthetic UPI transactions. I lead the team, focusing on ingestion and stream processing. | Kafka, PySpark, Redis, Docker | 🟡 In development |
+| **Consumer Lending Risk Analytics** | Cleaning, feature analysis and hypothesis testing on credit risk data | Python, Pandas, SciPy, Jupyter | 🟢 Capstone |
+| **Amazon S3 to Databricks** | Governed S3 access with IAM and Unity Catalog, plus CSV ingestion | AWS, Databricks, PySpark | 🔵 Technical lab |
+| **Airline Flight Delay Analysis** | Route delays, cancellations and airline performance dashboards | Flask, MySQL, Chart.js | 🟢 Application |
+| **DataForge AI** | Dataset import, previews, catalog and integrity checks (AI transformations planned) | Streamlit, Pandas, SQLite | 🟣 Prototype |
+
+## 🧰 Tech stack
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/github-contribution-grid-snake.svg">
-</picture>
-
+  <img src="https://skillicons.dev/icons?i=py,mysql,sqlite,redis,kafka,aws,gcp,docker,linux,flask,git,github&perline=6" alt="Python, MySQL, SQLite, Redis, Kafka, AWS, Google Cloud, Docker, Linux, Flask, Git, GitHub">
+  <br><br>
+  <code>SQL</code> <code>Apache Spark</code> <code>Databricks</code> <code>Parquet</code> <code>Pandas</code> <code>NumPy</code> <code>SciPy</code> <code>Jupyter</code> <code>Streamlit</code>
 </div>
 
----
+**Currently learning:** Apache Airflow, Delta Lake, Spark internals, medallion architecture
 
-## 🛠️ **TECH STACK & TOOLS**
-
-<div align="center">
-
-### 💻 **Development & Analytics**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### 🗄️ **Database & Backend**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### ☁️ **Data Engineering & Cloud**
-
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 📊 **GITHUB STATISTICS**
+## 📊 GitHub activity
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tn-cera&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF0000&text_color=FFFFFF" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=tn-cera&theme=radical&hide_border=true&background=0D1117&stroke=FF0000&ring=FF0000&fire=FF0000&currStreakLabel=FFFFFF" />
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tn-cera&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0000&text_color=FFFFFF" />
-
-</div>
-
----
-
-## 🌐 **CONNECT WITH ME**
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-navhade-85062628a/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tn-cera)
-
-</div>
-
----
-
-## 👀 **PROFILE VISITORS**
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=tn-cera&label=Profile%20Views&color=FF0000&style=for-the-badge)
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 **Random Dev Quote**
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🤣 **Programming Joke of the Day**
-
-<img src="https://readme-jokes.vercel.app/api?theme=radical" />
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
-
-**⭐ Template credit: [Awesome-Profile-README](https://github.com/kaali-k/Awesome-Profile-README)**
-
+  <img src="https://streak-stats.demolab.com/?user=tn-cera&hide_border=true&background=0B1020&ring=A78BFA&fire=FBBF24&currStreakLabel=2DD4BF&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak">
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg" alt="Snake eating my contribution graph">
+  </picture>
 </div>
