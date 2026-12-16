@@ -1,46 +1,102 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Tanmay Navhade | Data Engineering, Big Data Analytics, Cloud Computing">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&lines=Building+batch+and+streaming+pipelines;Turning+raw+data+into+useful+insights;Open+to+entry-level+data+and+cloud+roles" alt="Building batch and streaming pipelines">
-
-  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <img src="./assets/hero.svg" width="100%" alt="Tanmay Navhade, data engineering and cloud computing">
 </div>
 
-## 👋 About me
-
-I build **data engineering, distributed processing and analytics** projects, with a focus on well-structured, reproducible workflows that connect raw data to useful insights.
-
-## 🏆 Highlights
-
-<img src="assets/highlights.svg" width="100%" alt="307K+ loan applicants, 1.67M previous loan records, 100K flight records, 3 Kafka brokers">
-
-## 🚀 Projects
-
-| Project | What it does | Stack | Status |
-|---|---|---|---|
-| **FraudShield** | Real-time fraud detection on synthetic UPI transactions. I lead the team, focusing on ingestion and stream processing. | Kafka, PySpark, Redis, Docker | 🟡 In development |
-| **Consumer Lending Risk Analytics** | Cleaning, feature analysis and hypothesis testing on credit risk data | Python, Pandas, SciPy, Jupyter | 🟢 Capstone |
-| **Amazon S3 to Databricks** | Governed S3 access with IAM and Unity Catalog, plus CSV ingestion | AWS, Databricks, PySpark | 🔵 Technical lab |
-| **Airline Flight Delay Analysis** | Route delays, cancellations and airline performance dashboards | Flask, MySQL, Chart.js | 🟢 Application |
-| **DataForge AI** | Dataset import, previews, catalog and integrity checks (AI transformations planned) | Streamlit, Pandas, SQLite | 🟣 Prototype |
-
-## 🧰 Tech stack
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,mysql,sqlite,redis,kafka,aws,gcp,docker,linux,flask,git,github&perline=6" alt="Python, MySQL, SQLite, Redis, Kafka, AWS, Google Cloud, Docker, Linux, Flask, Git, GitHub">
-  <br><br>
-  <code>SQL</code> <code>Apache Spark</code> <code>Databricks</code> <code>Parquet</code> <code>Pandas</code> <code>NumPy</code> <code>SciPy</code> <code>Jupyter</code> <code>Streamlit</code>
+  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/"><img src="https://img.shields.io/badge/LINKEDIN-04060A?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0F172A" alt="LINKEDIN"></a>
+  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-04060A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0F172A" alt="REPOSITORIES"></a>
 </div>
 
-**Currently learning:** Apache Airflow, Delta Lake, Spark internals, medallion architecture
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""></div>
 
-## 📊 GitHub activity
+### 📡 Snapshot
+
+> I build **batch and streaming data pipelines**, from raw ingestion to useful insight.
+
+| Focus | Numbers | Where |
+| :--- | :--- | :--- |
+| **Credit risk analytics** | `307,511 applicants` · `1,670,214 past applications` | Consumer Lending |
+| **Flight reliability** | `~100,000 records` | Airline Delay Analysis |
+| **Streaming** | `3-broker Kafka KRaft` | FraudShield |
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""></div>
+
+### 🚀 Featured projects *(click to expand)*
+
+<details open>
+<summary><b>FraudShield</b> — Real-time fraud detection &nbsp;<code>In development</code></summary>
+<br>
+
+A team hackathon pipeline for synthetic UPI transactions. I am team lead, focused on ingestion and stream processing.
+
+* **Highlights:** Validated Kafka ingestion, Spark Structured Streaming, Bronze data and Redis. Initial ML scoring works; dashboard and benchmarks are in progress.
+* **Stack:** `Kafka` · `PySpark` · `Redis` · `Docker Compose`
+
+</details>
+
+<details>
+<summary><b>Consumer Lending Risk Analytics</b> — Credit risk EDA &nbsp;<code>Capstone</code></summary>
+<br>
+
+A study of consumer lending risk.
+
+* **Highlights:** Data cleaning, feature analysis, hypothesis testing and business recommendations.
+* **Stack:** `Python` · `Pandas` · `NumPy` · `SciPy` · `Jupyter`
+
+</details>
+
+<details>
+<summary><b>Amazon S3 to Databricks</b> — Governed cloud ingestion &nbsp;<code>Technical lab</code></summary>
+<br>
+
+S3 access through IAM roles, storage credentials and Unity Catalog.
+
+* **Highlights:** CSV ingestion with PySpark, filters, joins and aggregations.
+* **Stack:** `AWS S3` · `IAM` · `Databricks` · `Unity Catalog`
+
+</details>
+
+<details>
+<summary><b>Airline Flight Delay Analysis</b> — Analytics application &nbsp;<code>Application</code></summary>
+<br>
+
+A study of historical airline reliability.
+
+* **Highlights:** Route delays, cancellations, role-based dashboards and interactive charts.
+* **Stack:** `Python` · `Flask` · `MySQL` · `Chart.js`
+
+</details>
+
+<details>
+<summary><b>DataForge AI</b> — Dataset management &nbsp;<code>Prototype</code></summary>
+<br>
+
+A local dataset manager.
+
+* **Highlights:** File import, previews, catalog and integrity checks. AI transformations are planned.
+* **Stack:** `Python` · `Streamlit` · `Pandas` · `SQLite`
+
+</details>
+
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""></div>
+
+### 🛠️ Tech stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `SQL` |
+| **Data & streaming** | `Apache Kafka` · `PySpark` · `Databricks` · `Parquet` |
+| **Cloud & infra** | `AWS S3` · `Google Cloud` · `Docker` · `Linux` |
+| **Databases** | `MySQL` · `Redis` · `SQLite` |
+| **Learning now** | `Airflow` · `Delta Lake` · `Spark internals` · `Medallion architecture` |
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""></div>
+
+### 📊 Live stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=tn-cera&hide_border=true&background=0B1020&ring=A78BFA&fire=FBBF24&currStreakLabel=2DD4BF&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=tn-cera&background=04060A&border=1E293B&ring=F59E0B&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub streak">
   <br><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake-dark.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg" alt="Snake eating my contribution graph">
-  </picture>
+  <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake-dark.svg" width="100%" alt="Contribution snake">
 </div>
