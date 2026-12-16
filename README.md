@@ -1,156 +1,136 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header.png">
-    <img src="assets/profile-header.gif" width="100%" alt="Tanmay Navhade | Data Engineering • Big Data Analytics • Cloud Computing">
-  </picture>  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/tn-cera?tab=repositories"><img src="https://img.shields.io/badge/Repositories-102C3B?style=for-the-badge&amp;logo=github&amp;logoColor=60E2D5" alt="GitHub repositories"></a>
 
-  <strong>PGCP-BDA @ C-DAC   |   B.Tech CSE   |   Former Cloud Engineering Intern</strong>
-  <img src="assets/flow-divider.gif" width="100%" alt="">
-</div><h2 align="center">About Me</h2><p align="center">
-  Computer Science graduate with a background in cloud infrastructure, now building my skills in
-  <strong>data engineering, distributed data processing and analytics.</strong>
-  <br>
-  I focus on connecting raw data to useful insights through well-structured, reproducible data workflows.
-</p><table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Professional Background</strong>
-      <ul>
-        <li>Former Cloud Engineering Intern at Cybotronics Solutions, Pune</li>
-        <li>B.Tech in Computer Science &amp; Engineering (2025)</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Current Focus</strong>
-      <ul>
-        <li>Big Data Analytics at C-DAC</li>
-        <li>Batch and streaming pipelines</li>
-        <li>Cloud data infrastructure and orchestration</li>
-      </ul>
-    </td>
-  </tr>
-</table><p align="center"><img src="assets/flow-divider.gif" width="100%" alt=""></p><h2 align="center">Projects</h2><details open>
-<summary><strong>FraudShield</strong> &nbsp;·&nbsp; Real-Time Fraud Detection &nbsp; <img src="https://img.shields.io/badge/In%20Development-95601A?style=flat-square" alt="In development"></summary>
-A team hackathon project for processing synthetic UPI transactions and application events in a streaming fraud-detection pipeline. My role is team lead, with a focus on data ingestion and stream processing.
-- Documented three-broker Kafka KRaft infrastructure using Docker Compose.
-- Validated local Kafka ingestion, Spark Structured Streaming, Bronze data and Redis integration.
-- Initial ML scoring is available; batch analytics, the full dashboard and performance benchmarking remain in development.
-Stack: Python · Kafka · PySpark · Redis · Docker Compose
+# 🌟 TANMAY NAVHADE 🌟
+### ✨ Aspiring Data Engineer | Big Data Analytics ✨
 
-Repository  ·  Implementation status and evidence
-</details><details>
-<summary><strong>Consumer Lending Risk Analytics</strong> &nbsp;·&nbsp; Credit Risk EDA &nbsp; <img src="https://img.shields.io/badge/Capstone-176C68?style=flat-square" alt="Capstone"></summary>
-An exploratory and statistical study of consumer lending risk based on 307,511 current applicants and 1,670,214 previous loan applications.
-- Data cleaning, feature analysis and hypothesis testing.
-- Observational findings and business-oriented recommendations.
-- Analysis notebooks and report available in the repository.
-Stack: Python · Pandas · NumPy · SciPy · Jupyter
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=800&lines=Big+Data+Analytics+%40+C-DAC;Building+Data+Engineering+Projects;Exploring+Distributed+Data+Systems)](https://git.io/typing-svg)
 
-Repository  ·  Notebooks  ·  Report
-</details><details>
-<summary><strong>Amazon S3 to Databricks</strong> &nbsp;·&nbsp; Cloud Data Engineering &nbsp; <img src="https://img.shields.io/badge/Technical%20Lab-245A87?style=flat-square" alt="Technical lab"></summary>
-Configured and documented governed S3 access in Databricks through IAM roles, storage credentials and Unity Catalog external locations.
-- Demonstrated CSV ingestion using PySpark.
-- Practiced DataFrame filters, joins and aggregations.
-- Included setup guidance and a notebook with outputs.
-Stack: AWS S3 · AWS IAM · Databricks · Unity Catalog · PySpark
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&animation=twinkling&fontColor=fff" width="100%"/>
 
-Repository and setup guide  ·  Spark notebook
-</details><details>
-<summary><strong>Airline Flight Delay Analysis</strong> &nbsp;·&nbsp; Data Analytics Application &nbsp; <img src="https://img.shields.io/badge/Application-176C68?style=flat-square" alt="Application"></summary>
-A Flask and MySQL analytics application for studying historical airline reliability using approximately 100,000 flight records.
-- Analyzes route delays, cancellations, airline performance and daily trends.
-- Includes role-based dashboards and interactive charts.
-Stack: Python · Flask · MySQL · Chart.js
+</div>
 
-Repository
-</details><details>
-<summary><strong>DataForge AI</strong> &nbsp;·&nbsp; Dataset Management &nbsp; <img src="https://img.shields.io/badge/Prototype-615388?style=flat-square" alt="Prototype"></summary>
-A local dataset-management prototype with file import, previews, a persistent catalog and file integrity validation.
-- Streamlit interface for dataset ingestion and catalog browsing.
-- SQLite-based metadata persistence.
-- AI-assisted transformations are planned and are not yet implemented.
-Stack: Python · Streamlit · Pandas · SQLite
+---
 
-Repository
-</details><p align="center"><img src="assets/flow-divider.gif" width="100%" alt=""></p><h2 align="center">Technical Stack</h2><table align="center">
-  <tr>
-    <th align="left">Category</th>
-    <th align="left">Technologies</th>
-  </tr>
-  <tr>
-    <td><strong>Programming</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-102C3B?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python">
-      <img src="https://img.shields.io/badge/SQL-102C3B?style=for-the-badge" alt="SQL">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data Engineering</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Apache%20Kafka-102C3B?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white" alt="Apache Kafka">
-      <img src="https://img.shields.io/badge/Apache%20Spark-102C3B?style=for-the-badge&amp;logo=apachespark&amp;logoColor=F5A15D" alt="Apache Spark">
-      <img src="https://img.shields.io/badge/Databricks-102C3B?style=for-the-badge&amp;logo=databricks&amp;logoColor=FF7466" alt="Databricks">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Cloud &amp; Infrastructure</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/AWS%20S3-102C3B?style=for-the-badge&amp;logo=amazons3&amp;logoColor=8ACB68" alt="AWS S3">
-      <img src="https://img.shields.io/badge/Google%20Cloud-102C3B?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=76A9FA" alt="Google Cloud">
-      <img src="https://img.shields.io/badge/Docker-102C3B?style=for-the-badge&amp;logo=docker&amp;logoColor=56B7F5" alt="Docker">
-      <img src="https://img.shields.io/badge/Linux-102C3B?style=for-the-badge&amp;logo=linux&amp;logoColor=FFD43B" alt="Linux">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Databases &amp; Storage</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-102C3B?style=for-the-badge&amp;logo=mysql&amp;logoColor=7BC4E8" alt="MySQL">
-      <img src="https://img.shields.io/badge/Redis-102C3B?style=for-the-badge&amp;logo=redis&amp;logoColor=FF7466" alt="Redis">
-      <img src="https://img.shields.io/badge/SQLite-102C3B?style=for-the-badge&amp;logo=sqlite&amp;logoColor=7BC4E8" alt="SQLite">
-      <img src="https://img.shields.io/badge/Parquet-102C3B?style=for-the-badge" alt="Parquet">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Analytics</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Pandas-102C3B?style=for-the-badge&amp;logo=pandas&amp;logoColor=C6B5FF" alt="Pandas">
-      <img src="https://img.shields.io/badge/NumPy-102C3B?style=for-the-badge&amp;logo=numpy&amp;logoColor=7BC4E8" alt="NumPy">
-      <img src="https://img.shields.io/badge/SciPy-102C3B?style=for-the-badge&amp;logo=scipy&amp;logoColor=7BC4E8" alt="SciPy">
-      <img src="https://img.shields.io/badge/Jupyter-102C3B?style=for-the-badge&amp;logo=jupyter&amp;logoColor=F5A15D" alt="Jupyter">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Development</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Flask-102C3B?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask">
-      <img src="https://img.shields.io/badge/Streamlit-102C3B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF7466" alt="Streamlit">
-      <img src="https://img.shields.io/badge/Git-102C3B?style=for-the-badge&amp;logo=git&amp;logoColor=F5A15D" alt="Git">
-      <img src="https://img.shields.io/badge/GitHub-102C3B?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Currently Learning</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Apache%20Airflow-223546?style=flat-square&amp;logo=apacheairflow&amp;logoColor=60E2D5" alt="Apache Airflow">
-      <img src="https://img.shields.io/badge/Delta%20Lake-223546?style=flat-square" alt="Delta Lake">
-      <img src="https://img.shields.io/badge/Spark%20Internals-223546?style=flat-square&amp;logo=apachespark&amp;logoColor=F5A15D" alt="Spark internals">
-      <img src="https://img.shields.io/badge/Medallion%20Architecture-223546?style=flat-square" alt="Medallion architecture">
-    </td>
-  </tr>
-</table><p align="center"><img src="assets/flow-divider.gif" width="100%" alt=""></p><h2 align="center">Experience</h2>
-<strong>Cloud Engineering Intern</strong> — Cybotronics Solutions Pvt. Ltd., Pune
-<sub>May 2025 – November 2025</sub>
-- Worked with Google Cloud Compute Engine, IAM and Cloud Storage.
-- Supported infrastructure monitoring, first-level alert triage and Jira-based issue tracking.
-- Gained exposure to Linux, Windows and cloud cost estimation.
-<h2 align="center">Education</h2>Qualification	Institution
-PGCP — Big Data Analytics (Aug 2026 batch)	C-DAC
-B.Tech — Computer Science & Engineering (2025)	Dr. Babasaheb Ambedkar Technological University
-Diploma — Computer Science	Government Polytechnic Dharashiv
-<p align="center"><img src="assets/flow-divider.gif" width="100%" alt=""></p><p align="center">
-  <strong>Open to entry-level Data Engineering, Big Data and Cloud Engineering roles.</strong>
-  <br>
-  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/">Connect on LinkedIn</a>
-</p>
+## 🎯 **ABOUT ME**
+
+```typescript
+const developer = {
+    location: "India 🇮🇳",
+    title: "Aspiring Data Engineer",
+    role: "PGCP-BDA Student @ C-DAC",
+    education: {
+        current: "PGCP in Big Data Analytics",
+        completed: "B.Tech CSE | Diploma in Computer Science"
+    },
+    passions: [
+        "Building batch and streaming data pipelines",
+        "Exploring distributed data processing",
+        "Working with cloud data platforms and analytics"
+    ],
+    funFact: "I enjoy understanding how data systems work under the hood!"
+};
+```
+
+---
+
+## 🐍 **CONTRIBUTION SNAKE**
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+---
+
+## 🛠️ **TECH STACK & TOOLS**
+
+<div align="center">
+
+### 💻 **Development & Analytics**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### 🗄️ **Database & Backend**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+### ☁️ **Data Engineering & Cloud**
+
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 📊 **GITHUB STATISTICS**
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tn-cera&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=FF0000&text_color=FFFFFF" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=tn-cera&theme=radical&hide_border=true&background=0D1117&stroke=FF0000&ring=FF0000&fire=FF0000&currStreakLabel=FFFFFF" />
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tn-cera&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0000&text_color=FFFFFF" />
+
+</div>
+
+---
+
+## 🌐 **CONNECT WITH ME**
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-navhade-85062628a/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tn-cera)
+
+</div>
+
+---
+
+## 👀 **PROFILE VISITORS**
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=tn-cera&label=Profile%20Views&color=FF0000&style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 **Random Dev Quote**
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🤣 **Programming Joke of the Day**
+
+<img src="https://readme-jokes.vercel.app/api?theme=radical" />
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+
+**⭐ Template credit: [Awesome-Profile-README](https://github.com/kaali-k/Awesome-Profile-README)**
+
+</div>
