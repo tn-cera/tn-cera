@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Tanmay Navhade — animated original developer banner"/>
+  <img src="./assets/hero-blue.svg" width="100%" alt="Tanmay Navhade — animated original developer banner"/>
 </div>
 
 <p align="center">
@@ -70,7 +70,7 @@ tn-cera@systems-lab:~$ whoami
 ## 🛠️ Toolkit
 
 <div align="center">
-  <img src="./assets/ticker.svg" alt="Animated technology ticker" width="100%"/>
+  <img src="./assets/ticker-blue.svg" alt="Animated technology ticker" width="100%"/>
 </div>
 
 <div align="center">
@@ -95,7 +95,7 @@ tn-cera@systems-lab:~$ whoami
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tn-cera&amp;theme=react-dark&amp;hide_border=true&amp;area=true&amp;color=22d3ee&amp;line=8b5cf6&amp;point=f8fafc" width="100%" alt="Contribution activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tn-cera&amp;theme=react-dark&amp;hide_border=true&amp;area=true&amp;color=22d3ee&amp;line=2563eb&amp;point=f8fafc" width="100%" alt="Contribution activity graph"/>
 </div>
 
 ## 🐍 Contribution journal
@@ -111,7 +111,7 @@ tn-cera@systems-lab:~$ whoami
 <sub>Generated daily with <a href="https://github.com/Platane/snk">Platane/snk</a> · <a href="https://github.com/tn-cera/tn-cera/actions/workflows/snake.yml">Workflow status</a></sub>
 
 <div align="center">
-  <a href="https://github.com/tn-cera?tab=overview"><img src="https://streak-stats.demolab.com?user=tn-cera&amp;background=040710&amp;border=1E293B&amp;stroke=1E293B&amp;ring=22D3EE&amp;fire=8B5CF6&amp;currStreakLabel=22D3EE&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=64748B" alt="GitHub contribution streak"/></a>
+  <a href="https://github.com/tn-cera?tab=overview"><img src="https://streak-stats.demolab.com?user=tn-cera&amp;background=040710&amp;border=1E293B&amp;stroke=1E293B&amp;ring=22D3EE&amp;fire=38BDF8&amp;currStreakLabel=22D3EE&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=64748B" alt="GitHub contribution streak"/></a>
 </div>
 
 ---

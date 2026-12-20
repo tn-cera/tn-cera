@@ -3,7 +3,7 @@
   <desc id="desc">Animated illustrative event messages move through three Kafka partitions and two parallel Spark workers before reaching a durable data store. The artwork is not live infrastructure telemetry.</desc>
   <defs>
     <linearGradient id="base" x2="1" y2="1"><stop stop-color="#081222"/><stop offset="1" stop-color="#04070f"/></linearGradient>
-    <linearGradient id="gold" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8aa6c7" stroke-opacity=".035"/></pattern>
     <filter id="halo" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <style>
@@ -26,7 +26,7 @@
   <text class="mono label" x="57" y="40">TN-CERA / SYSTEMS LAB</text>
   <text class="text" x="54" y="80" font-size="39" font-weight="700" letter-spacing=".5">TANMAY NAVHADE</text>
   <text class="mono small" x="58" y="99">DATA ENGINEERING  ·  DISTRIBUTED SYSTEMS  ·  CLOUD</text>
-  <text class="text" x="1118" y="45" font-size="13" text-anchor="end" fill="#c4b5fd" font-style="italic">Curiosity, engineered.</text>
+  <text class="text" x="1118" y="45" font-size="13" text-anchor="end" fill="#93c5fd" font-style="italic">Curiosity, engineered.</text>
   <text class="mono small" x="1118" y="72" text-anchor="end">EXPLORATION / LEARNING / BUILDING</text>
   <!-- labels -->
   <g class="mono label">
@@ -64,20 +64,20 @@
     <g fill="#2dd4bf">
       <rect x="314" y="185" width="24" height="10" rx="2"/><rect x="342" y="185" width="24" height="10" rx="2" opacity=".6"/><rect x="370" y="185" width="24" height="10" rx="2" opacity=".45"/><rect x="398" y="185" width="24" height="10" rx="2" opacity=".8"/><rect x="426" y="185" width="24" height="10" rx="2" opacity=".3"/>
     </g>
-    <g fill="#a78bfa">
+    <g fill="#60a5fa">
       <rect x="314" y="246" width="24" height="10" rx="2" opacity=".65"/><rect x="342" y="246" width="24" height="10" rx="2"/><rect x="370" y="246" width="24" height="10" rx="2" opacity=".4"/><rect x="398" y="246" width="24" height="10" rx="2" opacity=".65"/><rect x="426" y="246" width="24" height="10" rx="2" opacity=".35"/>
     </g>
-    <g fill="#fbbf24">
+    <g fill="#38bdf8">
       <rect x="314" y="308" width="24" height="10" rx="2" opacity=".8"/><rect x="342" y="308" width="24" height="10" rx="2" opacity=".4"/><rect x="370" y="308" width="24" height="10" rx="2"/><rect x="398" y="308" width="24" height="10" rx="2" opacity=".6"/><rect x="426" y="308" width="24" height="10" rx="2" opacity=".35"/>
     </g>
-    <g fill="#a78bfa"><circle cx="480" cy="185" r="3" class="pulse"/><circle cx="480" cy="246" r="3" class="pulse"/><circle cx="480" cy="308" r="3" class="pulse"/></g>
+    <g fill="#60a5fa"><circle cx="480" cy="185" r="3" class="pulse"/><circle cx="480" cy="246" r="3" class="pulse"/><circle cx="480" cy="308" r="3" class="pulse"/></g>
   </g>
   <!-- workers -->
   <g class="mono">
     <rect class="node" x="600" y="192" width="190" height="48" rx="7"/><text x="613" y="211" font-size="12" fill="#f1f5f9">SPARK / WORKER 01</text>
     <rect class="node" x="600" y="251" width="190" height="48" rx="7"/><text x="613" y="270" font-size="12" fill="#f1f5f9">SPARK / WORKER 02</text>
     <g fill="#164e63"><rect x="614" y="219" width="100" height="5" rx="2"/><rect x="614" y="278" width="100" height="5" rx="2"/></g>
-    <g fill="#a78bfa"><rect x="614" y="219" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="3.4s" repeatCount="indefinite"/></rect><rect x="614" y="278" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="2.8s" repeatCount="indefinite"/></rect></g>
+    <g fill="#60a5fa"><rect x="614" y="219" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="3.4s" repeatCount="indefinite"/></rect><rect x="614" y="278" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="2.8s" repeatCount="indefinite"/></rect></g>
     
   </g>
   <!-- durable store -->
@@ -92,10 +92,10 @@
   <g class="particle" filter="url(#halo)">
     <circle r="4" fill="#22d3ee"><animateMotion dur="2.9s" repeatCount="indefinite" path="M218 245H249Q263 245 263 231V194Q263 184 275 184H301"/></circle>
     <circle r="4" fill="#34d399"><animateMotion dur="2.3s" begin=".5s" repeatCount="indefinite" path="M218 245H301"/></circle>
-    <circle r="4" fill="#c4b5fd"><animateMotion dur="3.1s" begin="1s" repeatCount="indefinite" path="M218 245H249Q263 245 263 259V295Q263 307 275 307H301"/></circle>
+    <circle r="4" fill="#93c5fd"><animateMotion dur="3.1s" begin="1s" repeatCount="indefinite" path="M218 245H249Q263 245 263 259V295Q263 307 275 307H301"/></circle>
     <circle r="4" fill="#22d3ee"><animateMotion dur="2.7s" begin=".4s" repeatCount="indefinite" path="M496 184H535Q547 184 547 198V215H600"/></circle>
     <circle r="4" fill="#34d399"><animateMotion dur="2.5s" begin=".7s" repeatCount="indefinite" path="M496 245H558Q572 245 572 231V216H600"/></circle>
-    <circle r="4" fill="#c4b5fd"><animateMotion dur="2.8s" repeatCount="indefinite" path="M496 307H535Q547 307 547 293V274H600"/></circle>
+    <circle r="4" fill="#93c5fd"><animateMotion dur="2.8s" repeatCount="indefinite" path="M496 307H535Q547 307 547 293V274H600"/></circle>
     <circle r="4" fill="#22d3ee"><animateMotion dur="2.9s" repeatCount="indefinite" path="M790 216H828Q842 216 842 235V246H906"/></circle>
     <circle r="4" fill="#34d399"><animateMotion dur="3.2s" begin=".9s" repeatCount="indefinite" path="M790 275H828Q842 275 842 257V246H906"/></circle>
   </g>
