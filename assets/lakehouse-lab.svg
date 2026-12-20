@@ -2,38 +2,38 @@
   <title id="t">Lakehouse transformation — raw, refined, modeled</title>
   <desc id="d">Illustrative data records are cleaned and then aggregated into business metrics. Moving markers represent transformations rather than live data.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#242521"/><stop offset="1" stop-color="#151814"/></linearGradient>
-    <style>.m{font-family:ui-monospace,Consolas,monospace}.heading{font-size:16px;fill:#f3eddf;font-weight:bold}.caption{font-size:11px;letter-spacing:1px;fill:#bfb9a7}.val{font-size:12px;fill:#e7e1d4}.box{fill:#191d18;stroke:#645d4e}.wire{fill:none;stroke:#a98d63;stroke-width:1.5;stroke-dasharray:4 5}@media(prefers-reduced-motion:reduce){.p{display:none}}</style>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1527"/><stop offset="1" stop-color="#04070f"/></linearGradient>
+    <style>.m{font-family:ui-monospace,Consolas,monospace}.heading{font-size:16px;fill:#f8fafc;font-weight:bold}.caption{font-size:11px;letter-spacing:1px;fill:#a7b7ce}.val{font-size:12px;fill:#e2e8f0}.box{fill:#0d1729;stroke:#31475e}.wire{fill:none;stroke:#38bdf8;stroke-width:1.5;stroke-dasharray:4 5}@media(prefers-reduced-motion:reduce){.p{display:none}}</style>
   </defs>
-  <rect x="1" y="1" width="1158" height="258" rx="14" fill="url(#bg)" stroke="#5b5547"/>
+  <rect x="1" y="1" width="1158" height="258" rx="14" fill="url(#bg)" stroke="#26354d"/>
   <text x="30" y="31" class="m caption">THE LAKEHOUSE / ANATOMY OF A TRANSFORMATION</text>
   <text x="1130" y="31" text-anchor="end" class="m caption">ILLUSTRATIVE RECORDS</text>
   <g class="m">
     <g transform="translate(30 50)">
-      <rect class="box" width="325" height="180" rx="9"/><rect width="325" height="4" rx="2" fill="#ad7955"/>
+      <rect class="box" width="325" height="180" rx="9"/><rect width="325" height="4" rx="2" fill="#c28560"/>
       <text x="14" y="29" class="heading">BRONZE / Raw events</text><text x="14" y="50" class="caption">PRESERVE SOURCE STRUCTURE</text>
-      <path d="M14 64H310" stroke="#51483f"/>
+      <path d="M14 64H310" stroke="#26364c"/>
       <text x="14" y="84" class="caption">ID</text><text x="92" y="84" class="caption">AMOUNT</text><text x="205" y="84" class="caption">STATUS</text>
       <g class="val"><text x="14" y="107">A01</text><text x="92" y="107">"1200"</text><text x="205" y="107">ok</text><text x="14" y="131">A02</text><text x="92" y="131">null</text><text x="205" y="131">?</text><text x="14" y="155">A03</text><text x="92" y="155">"250"</text><text x="205" y="155">OK</text></g>
-      <rect x="9" y="115" width="306" height="23" rx="3" fill="#ad7955" opacity=".15"><animate attributeName="opacity" values=".13;.55;.13" dur="2.9s" repeatCount="indefinite"/></rect>
+      <rect x="9" y="115" width="306" height="23" rx="3" fill="#c28560" opacity=".15"><animate attributeName="opacity" values=".13;.55;.13" dur="2.9s" repeatCount="indefinite"/></rect>
     </g>
     <g transform="translate(417 50)">
-      <rect class="box" width="325" height="180" rx="9"/><rect width="325" height="4" rx="2" fill="#a8b1ad"/>
+      <rect class="box" width="325" height="180" rx="9"/><rect width="325" height="4" rx="2" fill="#c0cad9"/>
       <text x="14" y="29" class="heading">SILVER / Valid records</text><text x="14" y="50" class="caption">TYPES, NULLS, VALIDATION</text>
-      <path d="M14 64H310" stroke="#51483f"/>
+      <path d="M14 64H310" stroke="#26364c"/>
       <text x="14" y="84" class="caption">ID</text><text x="92" y="84" class="caption">AMOUNT</text><text x="205" y="84" class="caption">STATUS</text>
       <g class="val"><text x="14" y="107">A01</text><text x="92" y="107">1200</text><text x="205" y="107">OK</text><text x="14" y="131">A03</text><text x="92" y="131">250</text><text x="205" y="131">OK</text></g>
-      <text x="14" y="158" class="caption" fill="#c1ac9a">A02 → QUARANTINE</text>
+      <text x="14" y="158" class="caption" fill="#fbbf24">A02 → QUARANTINE</text>
     </g>
     <g transform="translate(804 50)">
-      <rect class="box" width="326" height="180" rx="9"/><rect width="326" height="4" rx="2" fill="#d3b47b"/>
+      <rect class="box" width="326" height="180" rx="9"/><rect width="326" height="4" rx="2" fill="#f4c36a"/>
       <text x="14" y="29" class="heading">GOLD / Modeled output</text><text x="14" y="50" class="caption">AGGREGATE FOR ANALYTICS</text>
-      <path d="M14 64H312" stroke="#51483f"/>
-      <text x="14" y="88" class="caption">VALID EVENTS</text><text x="14" y="111" font-size="23" fill="#e8d7b4">2</text>
-      <text x="14" y="137" class="caption">TOTAL AMOUNT</text><text x="14" y="161" font-size="23" fill="#e8d7b4">1,450</text>
-      <g fill="#d3b47b"><rect x="210" y="99" width="24" height="62" rx="3"><animate attributeName="height" values="60;62;60" dur="2s" repeatCount="indefinite"/></rect><rect x="245" y="148" width="24" height="13" rx="3"/><rect x="280" y="87" width="24" height="74" rx="3" fill="#a5bd9b"/></g><g font-size="9" fill="#bfb9a7" text-anchor="middle"><text x="222" y="174">A01</text><text x="257" y="174">A03</text><text x="292" y="174">SUM</text></g>
+      <path d="M14 64H312" stroke="#26364c"/>
+      <text x="14" y="88" class="caption">VALID EVENTS</text><text x="14" y="111" font-size="23" fill="#dbeafe">2</text>
+      <text x="14" y="137" class="caption">TOTAL AMOUNT</text><text x="14" y="161" font-size="23" fill="#dbeafe">1,450</text>
+      <g fill="#f4c36a"><rect x="210" y="99" width="24" height="62" rx="3"><animate attributeName="height" values="60;62;60" dur="2s" repeatCount="indefinite"/></rect><rect x="245" y="148" width="24" height="13" rx="3"/><rect x="280" y="87" width="24" height="74" rx="3" fill="#34d399"/></g><g font-size="9" fill="#a7b7ce" text-anchor="middle"><text x="222" y="174">A01</text><text x="257" y="174">A03</text><text x="292" y="174">SUM</text></g>
     </g>
   </g>
   <path class="wire" d="M355 140H417M742 140H804"/>
-  <g class="p"><circle r="3.5" fill="#d3b47b"><animateMotion dur="2s" repeatCount="indefinite" path="M355 140H417"/></circle><circle r="3.5" fill="#a5bd9b"><animateMotion dur="2s" begin=".8s" repeatCount="indefinite" path="M742 140H804"/></circle></g>
+  <g class="p"><circle r="3.5" fill="#f4c36a"><animateMotion dur="2s" repeatCount="indefinite" path="M355 140H417"/></circle><circle r="3.5" fill="#34d399"><animateMotion dur="2s" begin=".8s" repeatCount="indefinite" path="M742 140H804"/></circle></g>
 </svg>

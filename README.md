@@ -1,16 +1,20 @@
 <div align="center">
-  <img src="./assets/systems-lab.svg" width="100%" alt="Tanmay Navhade — animated distributed systems lab"/>
+  <img src="./assets/hero.svg" width="100%" alt="Tanmay Navhade — animated original developer banner"/>
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/tn-cera?tab=repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/tn-cera?tab=overview">Contribution history</a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2600&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=DATA+ENGINEERING+%2F+BIG+DATA;BUILDING+WITH+KAFKA+%2B+SPARK;EXPLORING+DISTRIBUTED+SYSTEMS;PYTHON+%2F+SQL+%2F+CLOUD" alt="Animated introduction"/></a>
 </p>
 
-## The engineer behind the experiments
+<p align="center">
+  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
+  <img src="https://komarev.com/ghpvc/?username=tn-cera&amp;label=Profile+Views&amp;style=for-the-badge&amp;color=0891B2" alt="Profile views"/>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 👨‍💻 The engineer behind the experiments
 
 I'm **Tanmay Navhade**, a Computer Science graduate and PGCP-BDA learner at C-DAC. My interests sit at the intersection of data engineering, distributed computing and cloud infrastructure.
 
@@ -24,7 +28,7 @@ tn-cera@systems-lab:~$ whoami
   Approach    Learn the fundamentals, then build and verify
 ```
 
-## Engineering field notes
+## 🚀 Engineering field notes
 
 | Experiment | Engineering focus | Stack |
 | :--- | :--- | :--- |
@@ -45,7 +49,15 @@ tn-cera@systems-lab:~$ whoami
 
 </details>
 
-## Inside a lakehouse
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## ⚡ Inside distributed systems
+
+<div align="center">
+  <img src="./assets/systems-lab.svg" width="100%" alt="Animated Kafka partition and Spark worker simulation"/>
+</div>
+
+### Lakehouse transformation
 
 <div align="center">
   <img src="./assets/lakehouse-lab.svg" alt="Animated example showing raw events refined into validated records and aggregated output" width="100%"/>
@@ -53,7 +65,13 @@ tn-cera@systems-lab:~$ whoami
 
 <sub>Both architecture visuals are original illustrative simulations, not live performance metrics or production infrastructure.</sub>
 
-## Toolkit
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🛠️ Toolkit
+
+<div align="center">
+  <img src="./assets/ticker.svg" alt="Animated technology ticker" width="100%"/>
+</div>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,linux,docker,aws,gcp,postgres,mysql,redis,git,github&perline=10" alt="Python, Linux, Docker, AWS, Google Cloud, PostgreSQL, MySQL, Redis, Git and GitHub"/>
@@ -67,7 +85,20 @@ tn-cera@systems-lab:~$ whoami
 | Cloud and infrastructure | AWS, Google Cloud, Docker, Linux |
 | Storage | PostgreSQL, MySQL, Redis, SQLite |
 
-## Contribution journal
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 📊 Developer activity
+
+<div align="center">
+  <a href="https://github.com/tn-cera?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=tn-cera&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" width="49%" alt="GitHub stats"/></a>
+  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tn-cera&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="49%" alt="Repository language distribution"/></a>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tn-cera&amp;theme=react-dark&amp;hide_border=true&amp;area=true&amp;color=22d3ee&amp;line=8b5cf6&amp;point=f8fafc" width="100%" alt="Contribution activity graph"/>
+</div>
+
+## 🐍 Contribution journal
 
 <div align="center">
   <picture>
@@ -80,7 +111,7 @@ tn-cera@systems-lab:~$ whoami
 <sub>Generated daily with <a href="https://github.com/Platane/snk">Platane/snk</a> · <a href="https://github.com/tn-cera/tn-cera/actions/workflows/snake.yml">Workflow status</a></sub>
 
 <div align="center">
-  <a href="https://github.com/tn-cera?tab=overview"><img src="https://streak-stats.demolab.com?user=tn-cera&amp;background=151814&amp;border=5B5547&amp;stroke=5B5547&amp;ring=D3B47B&amp;fire=D3B47B&amp;currStreakLabel=D3B47B&amp;currStreakNum=F3EDDF&amp;sideNums=F3EDDF&amp;sideLabels=BFB9A7&amp;dates=A5BD9B" alt="GitHub contribution streak"/></a>
+  <a href="https://github.com/tn-cera?tab=overview"><img src="https://streak-stats.demolab.com?user=tn-cera&amp;background=040710&amp;border=1E293B&amp;stroke=1E293B&amp;ring=22D3EE&amp;fire=8B5CF6&amp;currStreakLabel=22D3EE&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=64748B" alt="GitHub contribution streak"/></a>
 </div>
 
 ---

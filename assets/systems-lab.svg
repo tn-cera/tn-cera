@@ -2,31 +2,31 @@
   <title id="title">Tanmay Navhade — Systems Lab</title>
   <desc id="desc">Animated illustrative event messages move through three Kafka partitions and two parallel Spark workers before reaching a durable data store. The artwork is not live infrastructure telemetry.</desc>
   <defs>
-    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#20211f"/><stop offset="1" stop-color="#111412"/></linearGradient>
-    <linearGradient id="gold" x2="1" y2="0"><stop stop-color="#e2c486"/><stop offset="1" stop-color="#9e7f49"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ece3d1" stroke-opacity=".035"/></pattern>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#081222"/><stop offset="1" stop-color="#04070f"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8aa6c7" stroke-opacity=".035"/></pattern>
     <filter id="halo" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <style>
       .mono{font-family:ui-monospace,Consolas,monospace;letter-spacing:1.2px}
-      .small{font-size:11px;fill:#aaa99d}
-      .label{font-size:12px;fill:#d0b47e;letter-spacing:2px}
-      .node{fill:#1a1d19;stroke:#6e6857;stroke-width:1}
-      .wire{fill:none;stroke:#797663;stroke-opacity:.65;stroke-width:1.5}
-      .cell{fill:#343a30}
-      .text{font-family:Arial,Helvetica,sans-serif;fill:#f3eddf}
+      .small{font-size:11px;fill:#a7b7ce}
+      .label{font-size:12px;fill:#22d3ee;letter-spacing:2px}
+      .node{fill:#0d1729;stroke:#31475e;stroke-width:1}
+      .wire{fill:none;stroke:#3e637f;stroke-opacity:.65;stroke-width:1.5}
+      .cell{fill:#263957}
+      .text{font-family:Arial,Helvetica,sans-serif;fill:#f8fafc}
       .pulse{animation:pulse 2.5s ease-in-out infinite}
       @keyframes pulse{50%{opacity:.35}}
       @media(prefers-reduced-motion:reduce){.particle{display:none}.pulse{animation:none}}
     </style>
   </defs>
-  <rect x="1" y="1" width="1158" height="438" rx="20" fill="url(#base)" stroke="#5b5547"/>
+  <rect x="1" y="1" width="1158" height="438" rx="20" fill="url(#base)" stroke="#26354d"/>
   <rect x="2" y="2" width="1156" height="436" rx="20" fill="url(#grid)"/>
-  <path d="M40 111H1120" stroke="#4a473f"/>
+  <path d="M40 111H1120" stroke="#24354d"/>
   <rect x="39" y="30" width="5" height="62" rx="2.5" fill="url(#gold)"/>
   <text class="mono label" x="57" y="40">TN-CERA / SYSTEMS LAB</text>
   <text class="text" x="54" y="80" font-size="39" font-weight="700" letter-spacing=".5">TANMAY NAVHADE</text>
   <text class="mono small" x="58" y="99">DATA ENGINEERING  ·  DISTRIBUTED SYSTEMS  ·  CLOUD</text>
-  <text class="text" x="1118" y="45" font-size="13" text-anchor="end" fill="#e8d2a0" font-style="italic">Curiosity, engineered.</text>
+  <text class="text" x="1118" y="45" font-size="13" text-anchor="end" fill="#c4b5fd" font-style="italic">Curiosity, engineered.</text>
   <text class="mono small" x="1118" y="72" text-anchor="end">EXPLORATION / LEARNING / BUILDING</text>
   <!-- labels -->
   <g class="mono label">
@@ -49,61 +49,61 @@
   <!-- source -->
   <rect class="node" x="48" y="175" width="170" height="141" rx="9"/>
   <g class="mono">
-    <text x="62" y="198" fill="#f1ebdf" font-size="13" font-weight="bold">event.jsonl</text>
-    <path d="M61 208H204" stroke="#41473d"/>
-    <text x="62" y="228" class="small">event_id</text><text x="205" y="228" fill="#dbbd83" font-size="12" text-anchor="end">A01</text>
-    <text x="62" y="250" class="small">topic</text><text x="205" y="250" fill="#a5bd9b" font-size="11" text-anchor="end">events</text>
-    <text x="62" y="272" class="small">format</text><text x="205" y="272" fill="#d0b47e" font-size="12" text-anchor="end">JSON</text>
-    <g fill="#a5bd9b"><rect x="62" y="290" width="22" height="5" rx="2"/><rect x="90" y="290" width="34" height="5" rx="2" opacity=".45"/><rect x="130" y="290" width="22" height="5" rx="2" opacity=".65"/><rect x="158" y="290" width="44" height="5" rx="2" opacity=".25"/></g>
+    <text x="62" y="198" fill="#f1f5f9" font-size="13" font-weight="bold">event.jsonl</text>
+    <path d="M61 208H204" stroke="#26364c"/>
+    <text x="62" y="228" class="small">event_id</text><text x="205" y="228" fill="#67e8f9" font-size="12" text-anchor="end">A01</text>
+    <text x="62" y="250" class="small">topic</text><text x="205" y="250" fill="#34d399" font-size="11" text-anchor="end">events</text>
+    <text x="62" y="272" class="small">format</text><text x="205" y="272" fill="#22d3ee" font-size="12" text-anchor="end">JSON</text>
+    <g fill="#34d399"><rect x="62" y="290" width="22" height="5" rx="2"/><rect x="90" y="290" width="34" height="5" rx="2" opacity=".45"/><rect x="130" y="290" width="22" height="5" rx="2" opacity=".65"/><rect x="158" y="290" width="44" height="5" rx="2" opacity=".25"/></g>
   </g>
   <!-- kafka partitions -->
   <g class="mono">
-    <rect class="node" x="301" y="161" width="195" height="46" rx="7"/><text x="314" y="178" fill="#e8d7b4" font-size="11">KAFKA / P0</text>
-    <rect class="node" x="301" y="222" width="195" height="46" rx="7"/><text x="314" y="239" fill="#e8d7b4" font-size="11">KAFKA / P1</text>
-    <rect class="node" x="301" y="284" width="195" height="46" rx="7"/><text x="314" y="301" fill="#e8d7b4" font-size="11">KAFKA / P2</text>
-    <g fill="#8da68f">
+    <rect class="node" x="301" y="161" width="195" height="46" rx="7"/><text x="314" y="178" fill="#dbeafe" font-size="11">KAFKA / P0</text>
+    <rect class="node" x="301" y="222" width="195" height="46" rx="7"/><text x="314" y="239" fill="#dbeafe" font-size="11">KAFKA / P1</text>
+    <rect class="node" x="301" y="284" width="195" height="46" rx="7"/><text x="314" y="301" fill="#dbeafe" font-size="11">KAFKA / P2</text>
+    <g fill="#2dd4bf">
       <rect x="314" y="185" width="24" height="10" rx="2"/><rect x="342" y="185" width="24" height="10" rx="2" opacity=".6"/><rect x="370" y="185" width="24" height="10" rx="2" opacity=".45"/><rect x="398" y="185" width="24" height="10" rx="2" opacity=".8"/><rect x="426" y="185" width="24" height="10" rx="2" opacity=".3"/>
     </g>
-    <g fill="#d3b47b">
+    <g fill="#a78bfa">
       <rect x="314" y="246" width="24" height="10" rx="2" opacity=".65"/><rect x="342" y="246" width="24" height="10" rx="2"/><rect x="370" y="246" width="24" height="10" rx="2" opacity=".4"/><rect x="398" y="246" width="24" height="10" rx="2" opacity=".65"/><rect x="426" y="246" width="24" height="10" rx="2" opacity=".35"/>
     </g>
-    <g fill="#c1ac9a">
+    <g fill="#fbbf24">
       <rect x="314" y="308" width="24" height="10" rx="2" opacity=".8"/><rect x="342" y="308" width="24" height="10" rx="2" opacity=".4"/><rect x="370" y="308" width="24" height="10" rx="2"/><rect x="398" y="308" width="24" height="10" rx="2" opacity=".6"/><rect x="426" y="308" width="24" height="10" rx="2" opacity=".35"/>
     </g>
-    <g fill="#d3b47b"><circle cx="480" cy="185" r="3" class="pulse"/><circle cx="480" cy="246" r="3" class="pulse"/><circle cx="480" cy="308" r="3" class="pulse"/></g>
+    <g fill="#a78bfa"><circle cx="480" cy="185" r="3" class="pulse"/><circle cx="480" cy="246" r="3" class="pulse"/><circle cx="480" cy="308" r="3" class="pulse"/></g>
   </g>
   <!-- workers -->
   <g class="mono">
-    <rect class="node" x="600" y="192" width="190" height="48" rx="7"/><text x="613" y="211" font-size="12" fill="#f1ebdf">SPARK / WORKER 01</text>
-    <rect class="node" x="600" y="251" width="190" height="48" rx="7"/><text x="613" y="270" font-size="12" fill="#f1ebdf">SPARK / WORKER 02</text>
-    <g fill="#b6cbb1"><rect x="614" y="219" width="100" height="5" rx="2"/><rect x="614" y="278" width="100" height="5" rx="2"/></g>
-    <g fill="#d3b47b"><rect x="614" y="219" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="3.4s" repeatCount="indefinite"/></rect><rect x="614" y="278" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="2.8s" repeatCount="indefinite"/></rect></g>
+    <rect class="node" x="600" y="192" width="190" height="48" rx="7"/><text x="613" y="211" font-size="12" fill="#f1f5f9">SPARK / WORKER 01</text>
+    <rect class="node" x="600" y="251" width="190" height="48" rx="7"/><text x="613" y="270" font-size="12" fill="#f1f5f9">SPARK / WORKER 02</text>
+    <g fill="#164e63"><rect x="614" y="219" width="100" height="5" rx="2"/><rect x="614" y="278" width="100" height="5" rx="2"/></g>
+    <g fill="#a78bfa"><rect x="614" y="219" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="3.4s" repeatCount="indefinite"/></rect><rect x="614" y="278" height="5" rx="2"><animate attributeName="width" values="8;100;8" dur="2.8s" repeatCount="indefinite"/></rect></g>
     
   </g>
   <!-- durable store -->
   <rect class="node" x="906" y="175" width="207" height="141" rx="9"/>
-  <g transform="translate(937 196)" stroke="#c4ac7d" fill="#2c3027">
+  <g transform="translate(937 196)" stroke="#38bdf8" fill="#0e2636">
     <path d="M0 15V74Q0 89 73 89Q146 89 146 74V15"/>
-    <ellipse cx="73" cy="15" rx="73" ry="15" fill="#3f4437"/>
+    <ellipse cx="73" cy="15" rx="73" ry="15" fill="#12394d"/>
     <path d="M0 43Q0 58 73 58Q146 58 146 43M0 67Q0 82 73 82Q146 82 146 67" fill="none" stroke-opacity=".5"/>
   </g>
-  <text class="mono" font-size="12" x="1009" y="301" text-anchor="middle" fill="#e8d7b4">DELTA / TABLES</text>
+  <text class="mono" font-size="12" x="1009" y="301" text-anchor="middle" fill="#dbeafe">DELTA / TABLES</text>
   <!-- packets -->
   <g class="particle" filter="url(#halo)">
-    <circle r="4" fill="#d6b67f"><animateMotion dur="2.9s" repeatCount="indefinite" path="M218 245H249Q263 245 263 231V194Q263 184 275 184H301"/></circle>
-    <circle r="4" fill="#a5bd9b"><animateMotion dur="2.3s" begin=".5s" repeatCount="indefinite" path="M218 245H301"/></circle>
-    <circle r="4" fill="#d2c3b5"><animateMotion dur="3.1s" begin="1s" repeatCount="indefinite" path="M218 245H249Q263 245 263 259V295Q263 307 275 307H301"/></circle>
-    <circle r="4" fill="#d6b67f"><animateMotion dur="2.7s" begin=".4s" repeatCount="indefinite" path="M496 184H535Q547 184 547 198V215H600"/></circle>
-    <circle r="4" fill="#a5bd9b"><animateMotion dur="2.5s" begin=".7s" repeatCount="indefinite" path="M496 245H558Q572 245 572 231V216H600"/></circle>
-    <circle r="4" fill="#d2c3b5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M496 307H535Q547 307 547 293V274H600"/></circle>
-    <circle r="4" fill="#d6b67f"><animateMotion dur="2.9s" repeatCount="indefinite" path="M790 216H828Q842 216 842 235V246H906"/></circle>
-    <circle r="4" fill="#a5bd9b"><animateMotion dur="3.2s" begin=".9s" repeatCount="indefinite" path="M790 275H828Q842 275 842 257V246H906"/></circle>
+    <circle r="4" fill="#22d3ee"><animateMotion dur="2.9s" repeatCount="indefinite" path="M218 245H249Q263 245 263 231V194Q263 184 275 184H301"/></circle>
+    <circle r="4" fill="#34d399"><animateMotion dur="2.3s" begin=".5s" repeatCount="indefinite" path="M218 245H301"/></circle>
+    <circle r="4" fill="#c4b5fd"><animateMotion dur="3.1s" begin="1s" repeatCount="indefinite" path="M218 245H249Q263 245 263 259V295Q263 307 275 307H301"/></circle>
+    <circle r="4" fill="#22d3ee"><animateMotion dur="2.7s" begin=".4s" repeatCount="indefinite" path="M496 184H535Q547 184 547 198V215H600"/></circle>
+    <circle r="4" fill="#34d399"><animateMotion dur="2.5s" begin=".7s" repeatCount="indefinite" path="M496 245H558Q572 245 572 231V216H600"/></circle>
+    <circle r="4" fill="#c4b5fd"><animateMotion dur="2.8s" repeatCount="indefinite" path="M496 307H535Q547 307 547 293V274H600"/></circle>
+    <circle r="4" fill="#22d3ee"><animateMotion dur="2.9s" repeatCount="indefinite" path="M790 216H828Q842 216 842 235V246H906"/></circle>
+    <circle r="4" fill="#34d399"><animateMotion dur="3.2s" begin=".9s" repeatCount="indefinite" path="M790 275H828Q842 275 842 257V246H906"/></circle>
   </g>
-  <path d="M40 355H1120" stroke="#4a473f"/>
+  <path d="M40 355H1120" stroke="#24354d"/>
   <g class="mono">
-    <circle cx="48" cy="382" r="4" fill="#a5bd9b" class="pulse"/>
-    <text x="60" y="386" fill="#c5c5b6" font-size="12">ILLUSTRATIVE SYSTEM / NOT LIVE TELEMETRY</text>
-    <text x="1118" y="386" text-anchor="end" font-size="11" fill="#d0b47e">EVENTS → LOG → COMPUTE → TABLES</text>
+    <circle cx="48" cy="382" r="4" fill="#34d399" class="pulse"/>
+    <text x="60" y="386" fill="#b3c7db" font-size="12">ILLUSTRATIVE SYSTEM / NOT LIVE TELEMETRY</text>
+    <text x="1118" y="386" text-anchor="end" font-size="11" fill="#22d3ee">EVENTS → LOG → COMPUTE → TABLES</text>
     <text x="40" y="418" class="small">Designed to explore the mechanics behind modern data systems.</text>
     <text x="1118" y="418" text-anchor="end" class="small">github.com/tn-cera</text>
   </g>
