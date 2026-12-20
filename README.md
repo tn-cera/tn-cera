@@ -1,121 +1,151 @@
+
 <div align="center">
-  <img src="./assets/hero-blue.svg" width="100%" alt="Tanmay Navhade — animated original developer banner"/>
+  <img src="./assets/hero-blue.svg" width="100%" alt="Tanmay Navhade"/>
 </div>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2600&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=DATA+ENGINEERING+%2F+BIG+DATA;BUILDING+WITH+KAFKA+%2B+SPARK;EXPLORING+DISTRIBUTED+SYSTEMS;PYTHON+%2F+SQL+%2F+CLOUD" alt="Animated introduction"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=1100&color=22D3EE&center=true&vCenter=true&width=800&lines=Data+Engineering+%7C+Big+Data;Apache+Kafka+%7C+Apache+Spark;Exploring+Distributed+Systems;Python+%7C+SQL+%7C+Cloud"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
-  <img src="https://komarev.com/ghpvc/?username=tn-cera&amp;label=Profile+Views&amp;style=for-the-badge&amp;color=0891B2" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/tanmay-navhade-85062628a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/tn-cera?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=tn-cera&label=Profile+Views&style=for-the-badge&color=0891B2"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 👨‍💻 The engineer behind the experiments
+## 👨‍💻 About Me
 
-I'm **Tanmay Navhade**, a Computer Science graduate and PGCP-BDA learner at C-DAC. My interests sit at the intersection of data engineering, distributed computing and cloud infrastructure.
+I'm **Tanmay Navhade**, a Computer Science graduate currently pursuing PGCP-BDA at C-DAC, with interests in Data Engineering, Big Data Analytics, Distributed Systems and Cloud Computing.
 
-I enjoy understanding *why* a system behaves the way it does — not just getting the code to run. My current work explores event delivery, batch and streaming processing, data quality, and workflow orchestration.
+I enjoy building data-driven solutions, understanding how distributed technologies work, and exploring reliable approaches to processing and managing data.
 
-```text
-tn-cera@systems-lab:~$ whoami
-  Focus       Data Engineering · Cloud · Analytics
-  Working on  Kafka · PySpark · Python · SQL
-  Exploring   Airflow · Delta Lake · Distributed Systems
-  Approach    Learn the fundamentals, then build and verify
+- 🔭 Working on batch and streaming data pipelines.
+- 🌱 Exploring Apache Spark, Kafka, Airflow and Delta Lake.
+- ☁️ Interested in cloud-native data platforms.
+- 🤝 Open to collaboration and data engineering opportunities.
+
+```python
+developer = {
+    "name": "Tanmay Navhade",
+    "focus": "Data Engineering",
+    "languages": ["Python", "SQL"],
+    "interests": [
+        "Distributed Systems",
+        "Big Data",
+        "Cloud Computing"
+    ],
+    "currently_learning": [
+        "Spark Internals",
+        "Apache Airflow",
+        "Lakehouse Architecture"
+    ]
+}
 ```
 
-## 🚀 Engineering field notes
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-| Experiment | Engineering focus | Stack |
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [**FraudShield**](https://github.com/tn-cera/FraudSheild) | Synthetic transaction streaming and fraud scoring; team hackathon, active development | Kafka, PySpark, Redis, Docker |
-| [**TweetPulse**](https://github.com/tn-cera/TweetPulse) | Reusable ETL stages and social-data quality; hands-on project | Python, Pandas, Airflow |
-| [**S3 to Databricks**](https://github.com/tn-cera/S3_To_DataBrick) | Cloud access, data ingestion, transformations | AWS S3, IAM, Databricks |
-| [**Consumer Lending Analytics**](https://github.com/tn-cera/EDA-Capstone) | Consumer-lending risk exploration and statistical analysis | Python, Pandas, SciPy |
-| [**IPL Analysis**](https://github.com/tn-cera/IPL-Analysis) | Exploratory analysis and sports-data storytelling | Python, Pandas |
-| [**Airline Delay Analysis**](https://github.com/tn-cera/airline_delay_analysis) | Historical flight reliability and dashboards | Flask, MySQL, Python |
-
-<details>
-<summary><b>What I'm investigating next</b></summary>
-
-- Consumer groups, partitioning and delivery semantics.
-- Spark execution, shuffles and stateful stream processing.
-- Reproducible ETL, observability and orchestration.
-- Lakehouse design, Delta tables and data-quality contracts.
-
-</details>
+| [FraudShield](https://github.com/tn-cera/FraudSheild) | Real-time fraud detection pipeline — in development | Kafka, PySpark, Redis, Docker |
+| [TweetPulse](https://github.com/tn-cera/TweetPulse) | Social media data processing and ETL workflows | Python, Pandas, Airflow |
+| [Consumer Lending Analytics](https://github.com/tn-cera/EDA-Capstone) | Credit risk analysis and statistical exploration | Python, Pandas, SciPy |
+| [S3 to Databricks](https://github.com/tn-cera/S3_To_DataBrick) | Cloud data ingestion and transformation | AWS, Databricks, PySpark |
+| [IPL Analysis](https://github.com/tn-cera/IPL-Analysis) | Cricket analytics and data visualization | Python, Pandas |
+| [Airline Delay Analysis](https://github.com/tn-cera/airline_delay_analysis) | Flight delay analysis and dashboards | Flask, MySQL, Python |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## ⚡ Inside distributed systems
+## ⚡ Distributed Data Processing
 
 <div align="center">
-  <img src="./assets/systems-lab.svg" width="100%" alt="Animated Kafka partition and Spark worker simulation"/>
+  <img src="./assets/systems-lab.svg" width="100%" alt="Distributed data processing architecture"/>
 </div>
 
-### Lakehouse transformation
+## 🏗️ Lakehouse Architecture
 
 <div align="center">
-  <img src="./assets/lakehouse-lab.svg" alt="Animated example showing raw events refined into validated records and aggregated output" width="100%"/>
+  <img src="./assets/lakehouse-lab.svg" width="100%" alt="Medallion architecture demonstration"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Toolkit
+## 🛠️ Technical Skills
 
 <div align="center">
-  <img src="./assets/ticker-blue.svg" alt="Animated technology ticker" width="100%"/>
+
+### Programming & Development
+
+<img src="https://skillicons.dev/icons?i=python,git,github,linux,vscode,fastapi,flask"/>
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite"/>
+
+### Big Data Technologies
+
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+
 </div>
+
+<br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,docker,aws,gcp,postgres,mysql,redis,git,github&perline=10" alt="Python, Linux, Docker, AWS, Google Cloud, PostgreSQL, MySQL, Redis, Git and GitHub"/>
+  <img src="./assets/ticker-blue.svg" width="100%" alt="Animated technology ticker"/>
 </div>
-
-| Domain | Tools and technologies |
-| :--- | :--- |
-| Programming and analysis | Python, SQL, Pandas, NumPy |
-| Distributed processing | Apache Kafka, Apache Spark, PySpark |
-| Lakehouse and orchestration | Databricks, Delta Lake, Apache Airflow |
-| Cloud and infrastructure | AWS, Google Cloud, Docker, Linux |
-| Storage | PostgreSQL, MySQL, Redis, SQLite |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📊 Developer activity
+## 📊 GitHub Statistics
 
 <div align="center">
-  <a href="https://github.com/tn-cera?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=tn-cera&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" width="49%" alt="GitHub stats"/></a>
-  <a href="https://github.com/tn-cera?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tn-cera&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="49%" alt="Repository language distribution"/></a>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tn-cera&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tn-cera&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </div>
 
+<br/>
+
 <div align="center">
-  <a href="https://github.com/tn-cera?tab=overview"><img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/activity.svg" width="100%" alt="Contribution activity graph — last 30 days"/></a>
+
+  <img width="75%" src="https://streak-stats.demolab.com?user=tn-cera&theme=tokyonight&hide_border=true"/>
+
 </div>
 
-## 🐍 Contribution journal
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🐍 Contribution Activity
 
 <div align="center">
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg" width="100%" alt="Contribution snake"/>
+    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg" width="100%" alt="Contribution Snake"/>
   </picture>
+
 </div>
 
-<sub>Generated daily with <a href="https://github.com/Platane/snk">Platane/snk</a> · <a href="https://github.com/tn-cera/tn-cera/actions/workflows/snake.yml">Workflow status</a></sub>
-
 <div align="center">
-  <a href="https://github.com/tn-cera?tab=overview"><img src="https://streak-stats.demolab.com?user=tn-cera&amp;background=040710&amp;border=1E293B&amp;stroke=1E293B&amp;ring=22D3EE&amp;fire=38BDF8&amp;currStreakLabel=22D3EE&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=64748B" alt="GitHub contribution streak"/></a>
+  <a href="https://github.com/tn-cera?tab=overview">View full contribution history</a>
 </div>
 
----
-
 <div align="center">
-  <sub>TN-CERA / SYSTEMS LAB</sub>
-  <br/>
-  <i>Curiosity, engineered.</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563EB,100:22D3EE&height=100&section=footer" width="100%"/>
 </div>
