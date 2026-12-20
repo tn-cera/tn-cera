@@ -63,8 +63,6 @@ tn-cera@systems-lab:~$ whoami
   <img src="./assets/lakehouse-lab.svg" alt="Animated example showing raw events refined into validated records and aggregated output" width="100%"/>
 </div>
 
-<sub>Both architecture visuals are original illustrative simulations, not live performance metrics or production infrastructure.</sub>
-
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Toolkit
@@ -95,7 +93,7 @@ tn-cera@systems-lab:~$ whoami
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tn-cera&amp;theme=react-dark&amp;hide_border=true&amp;area=true&amp;color=22d3ee&amp;line=2563eb&amp;point=f8fafc" width="100%" alt="Contribution activity graph"/>
+  <a href="https://github.com/tn-cera?tab=overview"><img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/activity.svg" width="100%" alt="Contribution activity graph — last 30 days"/></a>
 </div>
 
 ## 🐍 Contribution journal
