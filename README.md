@@ -137,7 +137,7 @@ developer = {
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg"/>
-    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg" width="100%" alt="Animated fire-breathing dragon over the GitHub contribution calendar"/>
+    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg" width="100%" alt="Animated serpentine dragon charging and illuminating the GitHub contribution calendar"/>
   </picture>
 
 </div>

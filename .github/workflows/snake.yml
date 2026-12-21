@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Check out profile source
         uses: actions/checkout@v4
-      - name: Generate fire-breathing contribution dragon
+      - name: Generate animated contribution dragon
         run: python3 scripts/generate_dragon.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
