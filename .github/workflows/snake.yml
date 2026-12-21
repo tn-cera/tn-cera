@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Contribution dragon
 on:
   workflow_dispatch:
   schedule:
@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/workflows/snake.yml"
       - "scripts/generate_activity.py"
+      - "scripts/generate_dragon.py"
 permissions:
   contents: write
 concurrency:
@@ -20,13 +21,10 @@ jobs:
     steps:
       - name: Check out profile source
         uses: actions/checkout@v4
-      - name: Generate adaptive contribution animations
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: tn-cera
-          outputs: |
-            dist/snake.svg?palette=github-light&color_snake=#2563EB&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#075985
-            dist/snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#161b22,#1e3a8a,#1d4ed8,#2563eb,#7dd3fc
+      - name: Generate fire-breathing contribution dragon
+        run: python3 scripts/generate_dragon.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Generate contribution activity graph
         run: python3 scripts/generate_activity.py
         env:

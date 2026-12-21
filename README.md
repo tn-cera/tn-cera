@@ -130,14 +130,14 @@ developer = {
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🐍 Contribution Activity
+## 🐉 Contribution Activity
 
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/snake.svg" width="100%" alt="Contribution Snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg"/>
+    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg" width="100%" alt="Animated fire-breathing dragon over the GitHub contribution calendar"/>
   </picture>
 
 </div>
