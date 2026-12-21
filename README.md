@@ -130,14 +130,14 @@ developer = {
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🐉 Contribution Activity
+## 🌐 Contribution Activity
 
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg"/>
-    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/dragon.svg" width="100%" alt="Animated serpentine dragon charging and illuminating the GitHub contribution calendar"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/metropolis-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/metropolis.svg"/>
+    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/metropolis.svg" width="100%" alt="Animated isometric city showing weekly GitHub contributions and the daily calendar"/>
   </picture>
 
 </div>
@@ -149,3 +149,4 @@ developer = {
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563EB,100:22D3EE&height=100&section=footer" width="100%"/>
 </div>
+
