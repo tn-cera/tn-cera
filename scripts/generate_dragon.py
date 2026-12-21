@@ -156,9 +156,9 @@ def build_frames(scenes):
         active=len(route)*VISIT
         scene_len=active+.65
         start=motion(0)
-        dense=[(start[0]-58+j,start[1]) for j in range(59)]
-        distances=[float(j) for j in range(59)]
-        dense_times=[-1+j/58 for j in range(59)]
+        dense=[(start[0]-30+j,start[1]) for j in range(31)]
+        distances=[float(j) for j in range(31)]
+        dense_times=[-1+j/30 for j in range(31)]
         for j in range(1,math.ceil(active*72)+1):
             t=min(active,j/72);p=motion(t);prev=dense[-1]
             distances.append(distances[-1]+math.dist(prev,p));dense.append(p);dense_times.append(t)
@@ -168,15 +168,15 @@ def build_frames(scenes):
             h=motion(now); cumulative=distances[index]
             # During stops the body holds its shape and gently ripples.
             body=[h]
-            for k in range(1,14):
-                target=max(0,cumulative-k*4.05)
+            for k in range(1,9):
+                target=max(0,cumulative-k*3.10)
                 idx=max(1,bisect.bisect_left(distances,target,0,index+1))
                 a,b=dense[idx-1],dense[idx]
                 ratio=(target-distances[idx-1])/max(.000001,distances[idx]-distances[idx-1])
                 ratio=max(0,min(1,ratio))
                 x=a[0]+(b[0]-a[0])*ratio;y=a[1]+(b[1]-a[1])*ratio
                 dx,dy=b[0]-a[0],b[1]-a[1];norm=math.hypot(dx,dy) or 1
-                wiggle=2.6*math.sin(TAU*(k/8-now*1.9))*min(1,k/3)
+                wiggle=1.6*math.sin(TAU*(k/8-now*1.9))*min(1,k/3)
                 body.append((x-dy/norm*wiggle,y+dx/norm*wiggle))
             # Face along trajectory while running; face target during attack.
             local=now%VISIT
@@ -264,21 +264,24 @@ def render(data,dark=True,demo=False):
     for t,d in events: effect(out,t,d,D,dark)
     if frames:
         bodies=[b for b,h,a,o in frames];pos=[pt(h) for b,h,a,o in frames];angles=[f(a) for b,h,a,o in frames];opacity=[f(o) for b,h,a,o in frames]
-        paths=[curve(b) for b in bodies]
+        paths=[curve(b[:6]) for b in bodies]
+        tails=[curve(b[5:]) for b in bodies]
         out.append(f'<g class="motion" opacity="0">{anim("opacity",opacity,D)}')
-        # Compact, independently flexing 55px serpentine body and tapering tail.
-        out.append(path_anim(paths,'fill="none" stroke="#071a38" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"',D))
-        out.append(path_anim(paths,'fill="none" stroke="#318bdc" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"',D))
-        out.append(path_anim(paths,'fill="none" stroke="#9deaff" stroke-width="2.1" stroke-dasharray="1 4" stroke-linecap="round"',D))
+        # Compact, independently flexing 25px serpentine body and tapering tail.
+        out.append(path_anim(tails,'fill="none" stroke="#071a38" stroke-width="4.5" stroke-linecap="round"',D))
+        out.append(path_anim(tails,'fill="none" stroke="#55b9f2" stroke-width="2.8" stroke-linecap="round"',D))
+        out.append(path_anim(paths,'fill="none" stroke="#071a38" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"',D))
+        out.append(path_anim(paths,'fill="none" stroke="#318bdc" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"',D))
+        out.append(path_anim(paths,'fill="none" stroke="#9deaff" stroke-width="1.5" stroke-dasharray="1 3" stroke-linecap="round"',D))
         # Small visible legs on the animated body; each based on the local tangent.
-        for idx,side in [(3,1),(5,-1),(8,1),(10,-1)]:
+        for idx,side in [(2,1),(3,-1),(5,1),(6,-1)]:
             legs=[]
             for b in bodies:
                 x,y=b[idx];dx=b[idx-1][0]-x;dy=b[idx-1][1]-y;norm=math.hypot(dx,dy) or 1
                 tx,ty=dx/norm,dy/norm;nx,ny=-ty*side,tx*side
-                a=(x+nx*4,y+ny*4);k=(x+nx*7-tx*2,y+ny*7-ty*2);z=(x+nx*10+tx*3,y+ny*10+ty*3)
-                legs.append("M"+pt(a)+" Q"+pt(k)+" "+pt(z)+" l"+pt((tx*3,ty*3)))
-            out.append(path_anim(legs,'fill="none" stroke="#a2eaff" stroke-width="1.6" stroke-linecap="round"',D))
+                a=(x+nx*2.7,y+ny*2.7);k=(x+nx*4.8-tx*1.5,y+ny*4.8-ty*1.5);z=(x+nx*6.2+tx*2,y+ny*6.2+ty*2)
+                legs.append("M"+pt(a)+" Q"+pt(k)+" "+pt(z)+" l"+pt((tx*2,ty*2)))
+            out.append(path_anim(legs,'fill="none" stroke="#a2eaff" stroke-width="1.15" stroke-linecap="round"',D))
         out.append(f'<g transform="translate({pos[0]})">{anim("transform",pos,D,kind="translate")}<g transform="rotate({angles[0]})">{anim("transform",angles,D,kind="rotate")}<g transform="scale(.25)">{HEAD}</g></g></g></g>')
     # Legends communicate count thresholds separately from the heatmap.
     out.append(f'<g font-family="Arial" font-size="11" fill="{muted}"><text x="24" y="275">Less</text>')
