@@ -1,0 +1,42 @@
+name: Atlantis
+
+on:
+  schedule:
+    - cron: "27 3,15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlantis-output
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'tn-cera/tn-cera'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Install requests
+        run: python -m pip install --disable-pip-version-check -r requirements-atlantis.txt
+      - name: Test contribution mapping and SVG validation
+        run: python -m unittest discover -s tests -p test_atlantis.py -v
+      - name: Read the tn-cera contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_CONTRIBUTION_TOKEN || github.token }}
+        run: python scripts/atlantis/generate_atlantis.py --username tn-cera --require-live --no-preview
+      - name: Validate both live images
+        run: python scripts/atlantis/generate_atlantis.py --validate --require-live
+      - name: Publish only to atlantis-output
+        run: python scripts/atlantis/publish.py

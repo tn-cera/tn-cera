@@ -135,9 +135,9 @@ developer = {
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/metropolis-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/output/metropolis.svg"/>
-    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/output/metropolis.svg" width="100%" alt="Animated isometric city showing weekly GitHub contributions and the daily calendar"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/atlantis-output/atlantis-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tn-cera/tn-cera/atlantis-output/atlantis.svg"/>
+    <img src="https://raw.githubusercontent.com/tn-cera/tn-cera/atlantis-output/atlantis.svg" width="100%" alt="A submarine scans Atlantis towers representing active GitHub weeks and highlights the corresponding dates"/>
   </picture>
 
 </div>
